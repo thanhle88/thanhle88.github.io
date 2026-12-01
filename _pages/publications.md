@@ -39,7 +39,7 @@ Journal Papers
 
 
 * <a href="https://www.sciencedirect.com/science/article/abs/pii/S0165168425002270" style="color: #046307; text-decoration: none; ">**Tensor-based Higher-Order Multivariate Singular Spectrum Analysis and Applications to Multichannel Biomedical Signal Analysis**</a> <a href="https://thanhle88.github.io/files/2025_SP_HOMSSA.pdf" style="color: red; text-decoration: none; "><i class="fas fa-fw fa-file-pdf zoom"></i>PDF</a> <br> <span style="text-decoration: underline">**T.T. Le**</span>, K. Abed-Meraim, N.L. Trung, P. Ravier, O. Buttelli, A. Holobar<br>
-**Elsevier Signal Processing**, 2025 (SJR/Scopus Q1) <br/>
+**Elsevier Signal Processing**, 2026 (SJR/Scopus Q1) <br/>
 
 *  <a href="https://ieeexplore.ieee.org/document/10379829" style="color: #046307; text-decoration: none; ">**OPIT: A Simple but Effective Method for Sparse Subspace Tracking in High-dimension and Low-sample-size Context**</a>  <a href="https://thanhle88.github.io/files/2024_TSP_OPIT_A_Simple_but_Effective_Method_for_Sparse_Subspace_Tracking_in_High-Dimension_and_Low-Sample-Size_Context.pdf" style="color: red; text-decoration: none; "><i class="fas fa-fw fa-file-pdf zoom"></i>PDF</a> <a href="https://thanhtbt.github.io/files/2023_TSP_OPIT_supplementary.pdf" style="color: red; text-decoration: none; "><i class="fas fa-fw fa-code zoom"></i>Proof</a> 
 <a href="https://github.com/thanhtbt/SST" style="color: red; text-decoration: none; "><i class="fab fa-fw fa-github zoom"></i>Code</a> <img src="https://img.shields.io/github/stars/thanhtbt/SST?style=social&label=" alt="stars"> <br> 
