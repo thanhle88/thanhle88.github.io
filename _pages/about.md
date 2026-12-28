@@ -1,5 +1,5 @@
 ---
-permalink: /
+permalink: /legacy-home/
 title: "Thanh Trung Le (Lê Trung Thành)"
 excerpt: "About me"
 author_profile: true
