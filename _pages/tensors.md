@@ -32,16 +32,15 @@ Current Members
   - Paper: [IEEE ISCIT](https://ieeexplore.ieee.org/document/11231466)
 
 - **Ta Giang Thuy Loan** (K68AI):
-  - Second Prize in Student Scientific Research Conference, VNU-UET, [Link](https://avitechresearch.vn/en/avitech-members-win-top-prizes-at-the-vnu-university-of-engineering-and-technology-students-research-contest-2026/)
   - Best Thesis Award
+  - Second Prize in Student Scientific Research Conference, VNU-UET, [Link](https://avitechresearch.vn/en/avitech-members-win-top-prizes-at-the-vnu-university-of-engineering-and-technology-students-research-contest-2026/)
   - Paper: [IEEE ISCIT](https://ieeexplore.ieee.org/document/11231466)
-
   
 
 Alumni
 ----
 - **Do Minh Nhat** (K67AI):
-  - Best Thesis Award and [Valedictorian](https://uet.vnu.edu.vn/thu-khoa-tot-nghiep-som-do-minh-nhat-thu-thach-ban-than-tu-lop-tien-trinh-dao-tao-tich-cuc-nganh-tri-tue-nhan-tao/)
+  - Best Thesis Award & [Valedictorian](https://uet.vnu.edu.vn/thu-khoa-tot-nghiep-som-do-minh-nhat-thu-thach-ban-than-tu-lop-tien-trinh-dao-tao-tich-cuc-nganh-tri-tue-nhan-tao/)
   - Paper: [ICASSP 2026](https://ieeexplore.ieee.org/document/11463179/)
 
 - **Nguyen Quy Dang** (K67AI):
