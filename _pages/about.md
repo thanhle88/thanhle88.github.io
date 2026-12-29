@@ -30,6 +30,7 @@ Applied mathematics, signal processing, optimization, data science, and their ap
 
 News
 ----
+- 29/12/2026: One paper accepted to IEEE Signal Processing Letters
 - 15/6/2026: One paper accepted to APSIPA Transactions on Signal and Information Processing
 - 12/5/2026: One paper accepted to IEEE EUSIPCO 2026.
 - 18/1/2026: Three papers accepted to IEEE ICASSP 2026.
