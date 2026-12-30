@@ -86,7 +86,7 @@ Journal Papers
  
 
 *   <a href="https://iopscience.iop.org/article/10.1088/1741-2552/ab5247" style="color: #046307; text-decoration: none; ">**Multichannel EEG Epileptic Spike Detection by a New Method of Tensor Decomposition**</a>  <a href="https://thanhtbt.github.io/files/2020_JNE(Raw).pdf" style="color: red; text-decoration: none; "><i class="fas fa-fw fa-file-pdf zoom"></i>PDF</a> <a href="https://thanhtbt.github.io/files/EEG_Ten_Technical_Report_Final.pdf" style="color: red; text-decoration: none; "><i class="fas fa-fw fa-code zoom"></i>Full</a>   <br><span style="text-decoration:underline">**T.T. Le**</span>, N.T.A Dao, V.D. Nguyen, N. L. Trung, & K. Abed-Meraim<br>
-**IOP Journal of Neural Engineering**, 2020  (SJR/Scopus Q1) <br>  
+**Journal of Neural Engineering**, 2020  (SJR/Scopus Q1) <br>  
 
 
 Conference Papers
