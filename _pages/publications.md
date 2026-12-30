@@ -33,7 +33,7 @@ Notes:
 Journal Papers
 ----
 
-* <a href="https://doi.org/xyz" style="color: #046307; text-decoration: none; ">**Identifiability and Cramér–Rao Bound for Triple Tensor Decomposition With Missing Data**</a>  <a href="https://thanhle88.github.io/files/2027_CRB_Triple.pdf" style="color: red; text-decoration: none; "><i class="fas fa-fw fa-file-pdf zoom"></i>PDF</a> <br> <span style="text-decoration: underline">**T.T. Le**</span>, N.Q.Dang, P.V. Tien, N.L. Trung, K. Abed-Meraim  <br>
+* <a href="https://ieeexplore.ieee.org/document/xyz" style="color: #046307; text-decoration: none; ">**Identifiability and Cramér–Rao Bound for Triple Tensor Decomposition With Missing Data**</a>  <a href="https://thanhle88.github.io/files/2027_CRB_Triple.pdf" style="color: red; text-decoration: none; "><i class="fas fa-fw fa-file-pdf zoom"></i>PDF</a> <br> <span style="text-decoration: underline">**T.T. Le**</span>, N.Q.Dang, P.V. Tien, N.L. Trung, K. Abed-Meraim  <br>
 **IEEE Signal Processing Letters**, 2027  (SJR/Scopus Q1)  <br/>
 
 
